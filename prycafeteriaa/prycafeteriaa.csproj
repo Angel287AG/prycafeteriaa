@@ -79,5 +79,11 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\prybebidafria\prybebidafria\prybebidafria.csproj">
+      <Project>{48a7d25c-70eb-1db0-15a6-b1e3f44abd08}</Project>
+      <Name>prybebidafria</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

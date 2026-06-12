@@ -1,20 +1,20 @@
 ﻿using System;
 using System.Collections.Generic;
 using System.Windows.Forms;
-using prybebidafria; // Conectamos con el contenedor de tus clases
+using prybebidafria;
 
+// Cambiamos el contenedor al de tus clases para que se conecten de inmediato
 namespace prycafeteriaa
 {
     public partial class txtExtra : Form
     {
-        // DECLARACIÓN DE LA LISTA GLOBAL
-        private List<bebidas> bebidas;
+        // DECLARACIÓN DE LA LISTA GLOBAL (Usando 'bebidas' en minúscula como tu clase base)
+        private List<bebidas> listaBebidas;
 
         public txtExtra()
         {
             InitializeComponent();
-            // INICIALIZACIÓN DE LA LISTA
-            bebidas = new List<bebidas>();
+            listaBebidas = new List<bebidas>();
         }
 
         // --- EVENTO DE LOS RADIO BUTTONS ---
@@ -45,35 +45,37 @@ namespace prycafeteriaa
         // --- BOTÓN PARA AGREGAR PRODUCTOS ---
         private void btnAgregar_Click(object sender, EventArgs e)
         {
-            // Rescatamos los valores de tus componentes reales en pantalla
+            // Rescatamos los valores de tus componentes en pantalla
             string nombre = txtNombre.Text.Trim();
             string tamano = cmbTamano.Text.Trim();
             float precio = float.Parse(txtprecio.Text.Trim());
             int extra = int.Parse(textBox3.Text.Trim());
 
-            // Decisión para evaluar qué objeto crear (Caliente, Fría o Energética)
+            // Estructura de decisión según la bebida seleccionada
             if (TxtCaliente.Checked)
             {
-                // CORREGIDO: Se envía en el orden del constructor de tu clase caliente (nombre, tamaño, temperatura, precio)
-                bebidas.Add(new bebida_caliente(nombre, tamano, (float)extra, precio));
+                // Orden del constructor original: (nombre, tamaño, temperatura, precio)
+                listaBebidas.Add(new bebida_caliente(nombre, tamano, (float)extra, precio));
             }
             else if (TxtFrio.Checked)
             {
-                // CORREGIDO: Se envía en el orden de tu clase fría (nombre, tamaño, hielos, precio)
-                bebidas.Add(new bebidafria(nombre, tamano, extra, precio));
+                // Orden del constructor original: (nombre, tamaño, hielos, precio)
+                listaBebidas.Add(new bebidafria(nombre, tamano, extra, precio));
             }
             else if (TxtEnergetica.Checked)
             {
-                // CORREGIDO: Se envía en el orden de tu clase energética (nombre, tamaño, precio, cafeína, marca)
-                bebidas.Add(new BebidaEnergetica(nombre, tamano, precio, extra, "Monster"));
+                // Orden del constructor original: (nombre, tamaño, precio, cafeína, marca)
+                listaBebidas.Add(new BebidaEnergetica(nombre, tamano, precio, extra, "Monster"));
             }
 
-            // Polimorfismo: Obtenemos el objeto base e imprimimos usando tu método virtual heredado
-            bebidas uBebida = bebidas[bebidas.Count - 1];
-            isbBebidas.Items.Add(uBebida.Prepararbebida());
+            // Polimorfismo: Obtenemos el último registro insertado usando la clase base
+            bebidas ultimaBebida = listaBebidas[listaBebidas.Count - 1];
 
-            // Actualización de la cantidad en la interfaz
-            ibiCantidad.Text = bebidas.Count + " Bebidas Registradas";
+            // Usamos tu método virtual directo que imprime los datos correspondientes
+            isbBebidas.Items.Add(ultimaBebida.Prepararbebida());
+
+            // Actualización del contador en la interfaz
+            ibiCantidad.Text = listaBebidas.Count + " Bebidas Registradas";
             Limpiarcomponentes();
         }
 
@@ -90,7 +92,7 @@ namespace prycafeteriaa
         {
             if (isbBebidas.SelectedIndex != -1)
             {
-                ibiDescripcion.Text = bebidas[isbBebidas.SelectedIndex].Prepararbebida();
+                ibiDescripcion.Text = listaBebidas[isbBebidas.SelectedIndex].Prepararbebida();
             }
         }
     }
