@@ -1,99 +1,91 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.ComponentModel;
+using System.Data;
+using System.Drawing;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 using System.Windows.Forms;
-using prybebidafria;
+using prycafeteriaa;
 
-// Cambiamos el contenedor al de tus clases para que se conecten de inmediato
 namespace prycafeteriaa
 {
-    public partial class txtExtra : Form
+    public partial class frmCafeteriaa: Form
     {
-        // DECLARACIÓN DE LA LISTA GLOBAL (Usando 'bebidas' en minúscula como tu clase base)
-        private List<bebidas> listaBebidas;
-
-        public txtExtra()
+        private List<Bebida> bebidas;
+        public frmCafeteriaa()
         {
             InitializeComponent();
-            listaBebidas = new List<bebidas>();
+            bebidas = new List<Bebida>();
         }
 
-        // --- EVENTO DE LOS RADIO BUTTONS ---
-        private void TxtCaliente_CheckedChanged(object sender, EventArgs e)
+        private void rdbCaliente_CheckedChanged(object sender, EventArgs e)
         {
-            if (TxtCaliente.Checked == true)
+            if (rdbCaliente.Checked == true)
             {
-                IblExtra.Text = "Temperatura";
+                lblExtra.Text = "Temperatura";
+            }
+             
+            {
+                lblExtra.Text = "Hielos";
             }
         }
-
-        private void TxtFrio_CheckedChanged(object sender, EventArgs e)
-        {
-            if (TxtFrio.Checked == true)
-            {
-                IblExtra.Text = "Hielos";
-            }
-        }
-
         private void TxtEnergetica_CheckedChanged(object sender, EventArgs e)
         {
             if (TxtEnergetica.Checked == true)
             {
-                IblExtra.Text = "Cafeína (mg)";
+                lblExtra.Text = "Cafeína (mg)";
             }
         }
-
-        // --- BOTÓN PARA AGREGAR PRODUCTOS ---
         private void btnAgregar_Click(object sender, EventArgs e)
         {
-            // Rescatamos los valores de tus componentes en pantalla
+            //recatamos valores
             string nombre = txtNombre.Text.Trim();
             string tamano = cmbTamano.Text.Trim();
-            float precio = float.Parse(txtprecio.Text.Trim());
-            int extra = int.Parse(textBox3.Text.Trim());
+            float precio = float.Parse(txtPrecio.Text.Trim());
+            int extra = int.Parse(txtExtra.Text.Trim());
 
-            // Estructura de decisión según la bebida seleccionada
-            if (TxtCaliente.Checked)
+            if (rdbCaliente.Checked)
             {
-                // Orden del constructor original: (nombre, tamaño, temperatura, precio)
-                listaBebidas.Add(new bebida_caliente(nombre, tamano, (float)extra, precio));
+                bebidas.Add(new BebidaCaliente(nombre, tamano, precio, extra));
             }
-            else if (TxtFrio.Checked)
+            else
             {
-                // Orden del constructor original: (nombre, tamaño, hielos, precio)
-                listaBebidas.Add(new bebidafria(nombre, tamano, extra, precio));
-            }
-            else if (TxtEnergetica.Checked)
-            {
-                // Orden del constructor original: (nombre, tamaño, precio, cafeína, marca)
-                listaBebidas.Add(new BebidaEnergetica(nombre, tamano, precio, extra, "Monster"));
+                bebidas.Add(new BebidaFria(nombre, tamano, precio, extra));
             }
 
-            // Polimorfismo: Obtenemos el último registro insertado usando la clase base
-            bebidas ultimaBebida = listaBebidas[listaBebidas.Count - 1];
+            if (bebidas[bebidas.Count - 1] is BebidaFria fria)
+            {
+                lsbBebidas.Items.Add(fria.Mensaje());
+            }
+            else if (bebidas[bebidas.Count - 1] is BebidaCaliente caliente)
+            {
+                lsbBebidas.Items.Add(caliente.Mensaje());
+            }
 
-            // Usamos tu método virtual directo que imprime los datos correspondientes
-            isbBebidas.Items.Add(ultimaBebida.Prepararbebida());
+            //lsbBebidas.Items.Add(bebidas[bebidas.Count-1].);
 
-            // Actualización del contador en la interfaz
-            ibiCantidad.Text = listaBebidas.Count + " Bebidas Registradas";
+            lblCantidad.Text = bebidas.Count + " Bebidas Registradas";
             Limpiarcomponentes();
         }
 
-        // --- MÉTODOS DE LIMPIEZA Y SELECCIÓN ---
         private void Limpiarcomponentes()
         {
             txtNombre.Clear();
-            txtprecio.Clear();
-            textBox3.Clear();
+            txtPrecio.Clear();
+            txtExtra.Clear();
             cmbTamano.SelectedIndex = -1;
         }
 
-        private void isbBebidas_SelectedIndexChanged(object sender, EventArgs e)
+        private void lsbBebidas_SelectedIndexChanged(object sender, EventArgs e)
         {
-            if (isbBebidas.SelectedIndex != -1)
-            {
-                ibiDescripcion.Text = listaBebidas[isbBebidas.SelectedIndex].Prepararbebida();
-            }
+            lblDescripcion.Text = bebidas[lsbBebidas.SelectedIndex].Preparar();
+        }
+
+        private void radioButton1_CheckedChanged(object sender, EventArgs e)
+        {
+
         }
     }
 }

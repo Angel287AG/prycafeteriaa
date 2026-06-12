@@ -1,18 +1,16 @@
-﻿using System;
-
-namespace prycafeteriaa
+﻿namespace prycafeteriaa
 {
-    partial class txtExtra
+    public partial class frmCafeteriaa
     {
         /// <summary>
-        /// Variable del diseñador necesaria.
+        /// Required designer variable.
         /// </summary>
         private System.ComponentModel.IContainer components = null;
 
         /// <summary>
-        /// Limpiar los recursos que se estén usando.
+        /// Clean up any resources being used.
         /// </summary>
-        /// <param name="disposing">true si los recursos administrados se deben desechar; false en caso contrario.</param>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
         protected override void Dispose(bool disposing)
         {
             if (disposing && (components != null))
@@ -22,255 +20,253 @@ namespace prycafeteriaa
             base.Dispose(disposing);
         }
 
-        #region Código generado por el Diseñador de Windows Forms
+        #region Windows Form Designer generated code
 
         /// <summary>
-        /// Método necesario para admitir el Diseñador. No se puede modificar
-        /// el contenido de este método con el editor de código.
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
         /// </summary>
-
-
-        #endregion
-
-        private System.Windows.Forms.RadioButton TxtCaliente;
-        private System.Windows.Forms.RadioButton TxtFrio;
-        private System.Windows.Forms.RadioButton TxtEnergetica;
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label IblExtra;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Button btnAgregar;
-        private System.Windows.Forms.ListBox isbBebidas;
-        private System.Windows.Forms.ComboBox cmbTamano;
-        private System.Windows.Forms.TextBox txtNombre;
-        private System.Windows.Forms.TextBox txtprecio;
-        private System.Windows.Forms.TextBox textBox3;
-        private System.Windows.Forms.Label ibiCantidad;
-        private System.Windows.Forms.Label ibiDescripcion;
-        private System.Windows.Forms.Label label2;
         private void InitializeComponent()
         {
-            this.TxtCaliente = new System.Windows.Forms.RadioButton();
-            this.TxtFrio = new System.Windows.Forms.RadioButton();
-            this.TxtEnergetica = new System.Windows.Forms.RadioButton();
-            this.label1 = new System.Windows.Forms.Label();
-            this.IblExtra = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
+            this.groupBox1 = new System.Windows.Forms.GroupBox();
             this.btnAgregar = new System.Windows.Forms.Button();
-            this.isbBebidas = new System.Windows.Forms.ListBox();
+            this.txtExtra = new System.Windows.Forms.TextBox();
+            this.lblExtra = new System.Windows.Forms.Label();
             this.cmbTamano = new System.Windows.Forms.ComboBox();
-            this.txtNombre = new System.Windows.Forms.TextBox();
-            this.txtprecio = new System.Windows.Forms.TextBox();
-            this.textBox3 = new System.Windows.Forms.TextBox();
-            this.ibiCantidad = new System.Windows.Forms.Label();
-            this.ibiDescripcion = new System.Windows.Forms.Label();
+            this.label3 = new System.Windows.Forms.Label();
+            this.txtPrecio = new System.Windows.Forms.TextBox();
             this.label2 = new System.Windows.Forms.Label();
+            this.txtNombre = new System.Windows.Forms.TextBox();
+            this.label1 = new System.Windows.Forms.Label();
+            this.rdbFrio = new System.Windows.Forms.RadioButton();
+            this.rdbCaliente = new System.Windows.Forms.RadioButton();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.lblCantidad = new System.Windows.Forms.Label();
+            this.lblDescripcion = new System.Windows.Forms.Label();
+            this.lsbBebidas = new System.Windows.Forms.ListBox();
+            this.TxtEnergetica = new System.Windows.Forms.RadioButton();
+            this.groupBox1.SuspendLayout();
+            this.groupBox2.SuspendLayout();
             this.SuspendLayout();
             // 
-            // TxtCaliente
+            // groupBox1
             // 
-            this.TxtCaliente.AutoSize = true;
-            this.TxtCaliente.Location = new System.Drawing.Point(12, 67);
-            this.TxtCaliente.Name = "TxtCaliente";
-            this.TxtCaliente.Size = new System.Drawing.Size(93, 20);
-            this.TxtCaliente.TabIndex = 0;
-            this.TxtCaliente.TabStop = true;
-            this.TxtCaliente.Text = "CALIENTE";
-            this.TxtCaliente.UseVisualStyleBackColor = true;
-            this.TxtCaliente.CheckedChanged += new System.EventHandler(this.radioButton1_CheckedChanged);
-            // 
-            // TxtFrio
-            // 
-            this.TxtFrio.AutoSize = true;
-            this.TxtFrio.Location = new System.Drawing.Point(102, 67);
-            this.TxtFrio.Name = "TxtFrio";
-            this.TxtFrio.Size = new System.Drawing.Size(59, 20);
-            this.TxtFrio.TabIndex = 1;
-            this.TxtFrio.TabStop = true;
-            this.TxtFrio.Text = "FRIO";
-            this.TxtFrio.UseVisualStyleBackColor = true;
-            // 
-            // TxtEnergetica
-            // 
-            this.TxtEnergetica.AutoSize = true;
-            this.TxtEnergetica.Location = new System.Drawing.Point(167, 67);
-            this.TxtEnergetica.Name = "TxtEnergetica";
-            this.TxtEnergetica.Size = new System.Drawing.Size(115, 20);
-            this.TxtEnergetica.TabIndex = 2;
-            this.TxtEnergetica.TabStop = true;
-            this.TxtEnergetica.Text = "ENERGETICA";
-            this.TxtEnergetica.UseVisualStyleBackColor = true;
-            this.TxtEnergetica.CheckedChanged += new System.EventHandler(this.TxtEnergetica_CheckedChanged);
-            // 
-            // label1
-            // 
-            this.label1.AutoSize = true;
-            this.label1.Location = new System.Drawing.Point(69, 20);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(160, 16);
-            this.label1.TabIndex = 3;
-            this.label1.Text = "REGISTRO DE BEBIDAS";
-            this.label1.Click += new System.EventHandler(this.label1_Click);
-            // 
-            // IblExtra
-            // 
-            this.IblExtra.AutoSize = true;
-            this.IblExtra.Location = new System.Drawing.Point(12, 258);
-            this.IblExtra.Name = "IblExtra";
-            this.IblExtra.Size = new System.Drawing.Size(111, 16);
-            this.IblExtra.TabIndex = 4;
-            this.IblExtra.Text = "TEMPERATURA";
-            // 
-            // label3
-            // 
-            this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(9, 154);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(57, 16);
-            this.label3.TabIndex = 5;
-            this.label3.Text = "PRECIO";
-            // 
-            // label4
-            // 
-            this.label4.AutoSize = true;
-            this.label4.Location = new System.Drawing.Point(9, 203);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(65, 16);
-            this.label4.TabIndex = 6;
-            this.label4.Text = "TAMANO";
-            // 
-            // label5
-            // 
-            this.label5.AutoSize = true;
-            this.label5.Location = new System.Drawing.Point(8, 106);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(66, 16);
-            this.label5.TabIndex = 7;
-            this.label5.Text = "NOMBRE";
+            this.groupBox1.Controls.Add(this.TxtEnergetica);
+            this.groupBox1.Controls.Add(this.btnAgregar);
+            this.groupBox1.Controls.Add(this.txtExtra);
+            this.groupBox1.Controls.Add(this.lblExtra);
+            this.groupBox1.Controls.Add(this.cmbTamano);
+            this.groupBox1.Controls.Add(this.label3);
+            this.groupBox1.Controls.Add(this.txtPrecio);
+            this.groupBox1.Controls.Add(this.label2);
+            this.groupBox1.Controls.Add(this.txtNombre);
+            this.groupBox1.Controls.Add(this.label1);
+            this.groupBox1.Controls.Add(this.rdbFrio);
+            this.groupBox1.Controls.Add(this.rdbCaliente);
+            this.groupBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox1.Location = new System.Drawing.Point(12, 12);
+            this.groupBox1.Name = "groupBox1";
+            this.groupBox1.Size = new System.Drawing.Size(393, 608);
+            this.groupBox1.TabIndex = 0;
+            this.groupBox1.TabStop = false;
+            this.groupBox1.Text = "REGISTRO DE BEBIDAS";
             // 
             // btnAgregar
             // 
-            this.btnAgregar.Location = new System.Drawing.Point(15, 322);
+            this.btnAgregar.Location = new System.Drawing.Point(118, 486);
             this.btnAgregar.Name = "btnAgregar";
-            this.btnAgregar.Size = new System.Drawing.Size(75, 23);
-            this.btnAgregar.TabIndex = 8;
-            this.btnAgregar.Text = "AGREGAR";
+            this.btnAgregar.Size = new System.Drawing.Size(131, 59);
+            this.btnAgregar.TabIndex = 10;
+            this.btnAgregar.Text = "Agregar";
             this.btnAgregar.UseVisualStyleBackColor = true;
             this.btnAgregar.Click += new System.EventHandler(this.btnAgregar_Click);
             // 
-            // isbBebidas
+            // txtExtra
             // 
-            this.isbBebidas.FormattingEnabled = true;
-            this.isbBebidas.ItemHeight = 16;
-            this.isbBebidas.Location = new System.Drawing.Point(323, 78);
-            this.isbBebidas.Name = "isbBebidas";
-            this.isbBebidas.Size = new System.Drawing.Size(294, 244);
-            this.isbBebidas.TabIndex = 9;
+            this.txtExtra.Location = new System.Drawing.Point(15, 408);
+            this.txtExtra.Name = "txtExtra";
+            this.txtExtra.Size = new System.Drawing.Size(360, 34);
+            this.txtExtra.TabIndex = 9;
+            // 
+            // lblExtra
+            // 
+            this.lblExtra.AutoSize = true;
+            this.lblExtra.Location = new System.Drawing.Point(10, 376);
+            this.lblExtra.Name = "lblExtra";
+            this.lblExtra.Size = new System.Drawing.Size(163, 29);
+            this.lblExtra.TabIndex = 8;
+            this.lblExtra.Text = "Temperatura";
             // 
             // cmbTamano
             // 
             this.cmbTamano.FormattingEnabled = true;
-            this.cmbTamano.Location = new System.Drawing.Point(12, 222);
+            this.cmbTamano.Items.AddRange(new object[] {
+            "Chico",
+            "Mediano",
+            "Grande"});
+            this.cmbTamano.Location = new System.Drawing.Point(11, 324);
             this.cmbTamano.Name = "cmbTamano";
-            this.cmbTamano.Size = new System.Drawing.Size(121, 24);
-            this.cmbTamano.TabIndex = 10;
+            this.cmbTamano.Size = new System.Drawing.Size(360, 37);
+            this.cmbTamano.TabIndex = 7;
             // 
-            // txtNombre
+            // label3
             // 
-            this.txtNombre.Location = new System.Drawing.Point(11, 125);
-            this.txtNombre.Name = "txtNombre";
-            this.txtNombre.Size = new System.Drawing.Size(100, 22);
-            this.txtNombre.TabIndex = 11;
+            this.label3.AutoSize = true;
+            this.label3.Location = new System.Drawing.Point(6, 281);
+            this.label3.Name = "label3";
+            this.label3.Size = new System.Drawing.Size(108, 29);
+            this.label3.TabIndex = 6;
+            this.label3.Text = "Tamaño";
             // 
-            // txtprecio
+            // txtPrecio
             // 
-            this.txtprecio.Location = new System.Drawing.Point(12, 178);
-            this.txtprecio.Name = "txtprecio";
-            this.txtprecio.Size = new System.Drawing.Size(100, 22);
-            this.txtprecio.TabIndex = 12;
-            // 
-            // textBox3
-            // 
-            this.textBox3.Location = new System.Drawing.Point(15, 288);
-            this.textBox3.Name = "textBox3";
-            this.textBox3.Size = new System.Drawing.Size(100, 22);
-            this.textBox3.TabIndex = 13;
-            // 
-            // ibiCantidad
-            // 
-            this.ibiCantidad.AutoSize = true;
-            this.ibiCantidad.Location = new System.Drawing.Point(364, 329);
-            this.ibiCantidad.Name = "ibiCantidad";
-            this.ibiCantidad.Size = new System.Drawing.Size(144, 16);
-            this.ibiCantidad.TabIndex = 14;
-            this.ibiCantidad.Text = "0 bebidas Registradas";
-            // 
-            // ibiDescripcion
-            // 
-            this.ibiDescripcion.AutoSize = true;
-            this.ibiDescripcion.Location = new System.Drawing.Point(364, 375);
-            this.ibiDescripcion.Name = "ibiDescripcion";
-            this.ibiDescripcion.Size = new System.Drawing.Size(165, 16);
-            this.ibiDescripcion.TabIndex = 15;
-            this.ibiDescripcion.Text = "Descripcion de la bebidas";
+            this.txtPrecio.Location = new System.Drawing.Point(11, 234);
+            this.txtPrecio.Name = "txtPrecio";
+            this.txtPrecio.Size = new System.Drawing.Size(360, 34);
+            this.txtPrecio.TabIndex = 5;
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(369, 20);
+            this.label2.Location = new System.Drawing.Point(6, 202);
             this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(153, 16);
-            this.label2.TabIndex = 16;
-            this.label2.Text = "BEBIDAS AGREGADAS";
-            this.label2.Click += new System.EventHandler(this.label2_Click);
+            this.label2.Size = new System.Drawing.Size(89, 29);
+            this.label2.TabIndex = 4;
+            this.label2.Text = "Precio";
             // 
-            // txtExtra
+            // txtNombre
             // 
-            this.ClientSize = new System.Drawing.Size(672, 482);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.ibiDescripcion);
-            this.Controls.Add(this.ibiCantidad);
-            this.Controls.Add(this.textBox3);
-            this.Controls.Add(this.txtprecio);
-            this.Controls.Add(this.txtNombre);
-            this.Controls.Add(this.cmbTamano);
-            this.Controls.Add(this.isbBebidas);
-            this.Controls.Add(this.btnAgregar);
-            this.Controls.Add(this.label5);
-            this.Controls.Add(this.label4);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.IblExtra);
-            this.Controls.Add(this.label1);
-            this.Controls.Add(this.TxtEnergetica);
-            this.Controls.Add(this.TxtFrio);
-            this.Controls.Add(this.TxtCaliente);
-            this.Name = "txtExtra";
+            this.txtNombre.Location = new System.Drawing.Point(11, 146);
+            this.txtNombre.Name = "txtNombre";
+            this.txtNombre.Size = new System.Drawing.Size(360, 34);
+            this.txtNombre.TabIndex = 3;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Location = new System.Drawing.Point(6, 104);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(107, 29);
+            this.label1.TabIndex = 2;
+            this.label1.Text = "Nombre";
+            // 
+            // rdbFrio
+            // 
+            this.rdbFrio.AutoSize = true;
+            this.rdbFrio.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rdbFrio.Location = new System.Drawing.Point(224, 33);
+            this.rdbFrio.Name = "rdbFrio";
+            this.rdbFrio.Size = new System.Drawing.Size(147, 24);
+            this.rdbFrio.TabIndex = 1;
+            this.rdbFrio.TabStop = true;
+            this.rdbFrio.Text = "Bebidas Frias";
+            this.rdbFrio.UseVisualStyleBackColor = true;
+            // 
+            // rdbCaliente
+            // 
+            this.rdbCaliente.AutoSize = true;
+            this.rdbCaliente.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.rdbCaliente.Location = new System.Drawing.Point(6, 33);
+            this.rdbCaliente.Name = "rdbCaliente";
+            this.rdbCaliente.Size = new System.Drawing.Size(183, 24);
+            this.rdbCaliente.TabIndex = 0;
+            this.rdbCaliente.TabStop = true;
+            this.rdbCaliente.Text = "Bebidas Calientes";
+            this.rdbCaliente.UseVisualStyleBackColor = true;
+            this.rdbCaliente.CheckedChanged += new System.EventHandler(this.rdbCaliente_CheckedChanged);
+            // 
+            // groupBox2
+            // 
+            this.groupBox2.Controls.Add(this.lblCantidad);
+            this.groupBox2.Controls.Add(this.lblDescripcion);
+            this.groupBox2.Controls.Add(this.lsbBebidas);
+            this.groupBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox2.Location = new System.Drawing.Point(428, 12);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(450, 608);
+            this.groupBox2.TabIndex = 1;
+            this.groupBox2.TabStop = false;
+            this.groupBox2.Text = "Bebidas Registradas";
+            // 
+            // lblCantidad
+            // 
+            this.lblCantidad.AutoSize = true;
+            this.lblCantidad.Location = new System.Drawing.Point(6, 501);
+            this.lblCantidad.Name = "lblCantidad";
+            this.lblCantidad.Size = new System.Drawing.Size(277, 29);
+            this.lblCantidad.TabIndex = 2;
+            this.lblCantidad.Text = "0 Bebidas Registradas";
+            // 
+            // lblDescripcion
+            // 
+            this.lblDescripcion.AutoSize = true;
+            this.lblDescripcion.Location = new System.Drawing.Point(6, 413);
+            this.lblDescripcion.Name = "lblDescripcion";
+            this.lblDescripcion.Size = new System.Drawing.Size(166, 29);
+            this.lblDescripcion.TabIndex = 1;
+            this.lblDescripcion.Text = "Descripcion: ";
+            // 
+            // lsbBebidas
+            // 
+            this.lsbBebidas.FormattingEnabled = true;
+            this.lsbBebidas.ItemHeight = 29;
+            this.lsbBebidas.Location = new System.Drawing.Point(6, 59);
+            this.lsbBebidas.Name = "lsbBebidas";
+            this.lsbBebidas.Size = new System.Drawing.Size(438, 323);
+            this.lsbBebidas.TabIndex = 0;
+            this.lsbBebidas.SelectedIndexChanged += new System.EventHandler(this.lsbBebidas_SelectedIndexChanged);
+            // 
+            // TxtEnergetica
+            // 
+            this.TxtEnergetica.AutoSize = true;
+            this.TxtEnergetica.Font = new System.Drawing.Font("Microsoft Sans Serif", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.TxtEnergetica.Location = new System.Drawing.Point(104, 77);
+            this.TxtEnergetica.Name = "TxtEnergetica";
+            this.TxtEnergetica.Size = new System.Drawing.Size(222, 24);
+            this.TxtEnergetica.TabIndex = 11;
+            this.TxtEnergetica.TabStop = true;
+            this.TxtEnergetica.Text = "BEBIDA ENERGETICA";
+            this.TxtEnergetica.UseVisualStyleBackColor = true;
+            this.TxtEnergetica.CheckedChanged += new System.EventHandler(this.radioButton1_CheckedChanged);
+            // 
+            // frmCafeteriaa
+            // 
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
+            this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.Color.OldLace;
+            this.ClientSize = new System.Drawing.Size(890, 632);
+            this.Controls.Add(this.groupBox2);
+            this.Controls.Add(this.groupBox1);
+            this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedDialog;
+            this.Name = "frmCafeteriaa";
+            this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
+            this.Text = "frmCafeteria";
+            this.groupBox1.ResumeLayout(false);
+            this.groupBox1.PerformLayout();
+            this.groupBox2.ResumeLayout(false);
+            this.groupBox2.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
-        private void label1_Click(object sender, EventArgs e)
-        {
+        #endregion
 
-        }
-
-        private void radioButton1_CheckedChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void label2_Click(object sender, EventArgs e)
-        {
-
-        }
-
-
-
+        private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.RadioButton rdbCaliente;
+        private System.Windows.Forms.RadioButton rdbFrio;
+        private System.Windows.Forms.TextBox txtNombre;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.ComboBox cmbTamano;
+        private System.Windows.Forms.Label label3;
+        private System.Windows.Forms.TextBox txtPrecio;
+        private System.Windows.Forms.Label label2;
+        private System.Windows.Forms.Button btnAgregar;
+        private System.Windows.Forms.TextBox txtExtra;
+        private System.Windows.Forms.Label lblExtra;
+        private System.Windows.Forms.GroupBox groupBox2;
+        private System.Windows.Forms.Label lblCantidad;
+        private System.Windows.Forms.Label lblDescripcion;
+        private System.Windows.Forms.ListBox lsbBebidas;
+        private System.Windows.Forms.RadioButton TxtEnergetica;
     }
 }
-
-
